@@ -48,7 +48,7 @@ installs the below necessary tools with [Chocolatey](https://chocolatey.org/)
     vs_install_version = 'vs16'
     ```
     Note:
-    If the repo url is SSH (like in the above example) and not HTTPS it needs to verification and authentication while fetching the code. So create an ssh private key for the build machine and add that to your [GitHub account](https://docs.github.com/en/enterprise-cloud@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+    If the repo url scheme is SSH (like in the above example) and not HTTPS it needs to verification and authentication while fetching the code. So create an ssh private key for the build machine and add that to your [GitHub account](https://docs.github.com/en/enterprise-cloud@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
     Since the cerbero build runs in msys2 shell the SSH keys present in the default user path in Windows will not be picked. So add the `known_hosts` and public/private keys to the msys2 home directory for e.g. C:\msys2\home\username\\.ssh
 
 8. Run the cerbero bootstrap. It will install all the missing parts of the build system and necessary toolchains
